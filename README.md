@@ -1,2 +1,40 @@
-# DapurJajananIbu
-Website informasi dan promosi UMKM Dapur Jajanan Ibu untuk memperkenalkan produk jajanan pasar dan memperluas jangkauan pemasaran.
+# Dapur Jajanan Ibu
+
+Website Dapur Jajanan Ibu merupakan sistem informasi dan promosi UMKM yang bertujuan untuk memperkenalkan berbagai produk jajanan pasar serta membantu memperluas jangkauan pemasaran usaha.
+
+## Tentang Website
+
+Website ini dikembangkan untuk memudahkan konsumen dalam melihat informasi produk jajanan dan profil usaha Dapur Jajanan Ibu. Konsumen juga dapat melakukan pemesanan dengan menghubungi penjual secara langsung melalui WhatsApp.
+
+## Fitur Website
+
+### Admin
+- Login dan logout admin.
+- Mengelola data jajanan.
+- Menambah, mengubah, dan menghapus produk.
+- Mengelola informasi profil usaha.
+- Melihat ringkasan data pada dashboard.
+
+### Konsumen
+- Registrasi dan login akun.
+- Melihat daftar jajanan.
+- Melihat detail produk.
+- Melihat profil usaha.
+- Melakukan pemesanan melalui WhatsApp.
+
+## Teknologi yang Digunakan
+- PHP
+- MySQL
+- Bootstrap
+- AdminLTE
+- HTML, CSS, dan JavaScript
+
+## Database
+
+Database yang digunakan bernama `dapur_jajanan_ibu`, dengan tabel:
+- `users`
+- `jajanan`
+- `profil_usaha`
+
+## Pengembang
+Proyek ini dikembangkan sebagai bagian dari tugas pemrograman website sekaligus mendukung promosi UMKM Dapur Jajanan Ibu saya sendiri.
