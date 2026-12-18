@@ -4,10 +4,10 @@
 class Database
 {
     private $db = "";
-    private $servername = "sql211.ezyro.com";
-    private $username = "ezyro_43724768";
-    private $password = "2d68fce63";
-    private $dbname = "ezyro_43724768_dapur_jajanan_ibu";
+    private $servername = "localhost";
+    private $username = "root";
+    private $password = "";
+    private $dbname = "dapur_jajanan_ibu";
     private $port = "3306";
 
     // Koneksi database
