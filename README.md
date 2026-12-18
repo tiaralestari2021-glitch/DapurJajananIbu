@@ -35,6 +35,15 @@ Database yang digunakan bernama `dapur_jajanan_ibu`, dengan tabel:
 - `users`
 - `jajanan`
 - `profil_usaha`
+  
+## Akun Contoh
+
+Database `dapur_jajanan_ibu.sql` telah memuat akun administrator yang dapat langsung digunakan untuk masuk ke sistem.
+
+Peran: Admin
+Username: Ibu Ani
+Password: Ani123
+Pengguna baru juga dapat membuat akun konsumen sendiri melalui tautan **Mendaftar baru** pada halaman login.
 
 ## Pengembang
-Proyek ini dikembangkan sebagai bagian dari tugas pemrograman website sekaligus mendukung promosi UMKM Dapur Jajanan Ibu saya sendiri.
+Proyek ini dikembangkan sebagai bagian dari tugas pemrograman website sekaligus mendukung promosi UMKM Dapur Jajanan Ibu.
